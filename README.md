@@ -1,5 +1,5 @@
 [main.py](https://github.com/user-attachments/files/30369472/main.py)
-# EduFees 💰 — School Fee Tracker
+# EduFees 💰 — School Fee Tracker. 
 
 A command-line Python tool that helps school administrators and teachers in African schools track student fee payments, generate collection reports, and manage outstanding balances — simply and without internet.
 
